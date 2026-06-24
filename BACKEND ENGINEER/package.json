@@ -1,0 +1,43 @@
+{
+  "name": "chatbot-backend",
+  "version": "1.0.0",
+  "description": "ChatBot backend API with real-time communication",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "seed": "ts-node src/seed.ts",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "format": "prettier --write src/**/*.ts",
+    "test": "jest --forceExit --detectOpenHandles",
+    "test:unit": "jest --testMatch='**/__tests__/unit/**/*.test.ts' --forceExit",
+    "test:api": "jest --testMatch='**/__tests__/api/**/*.test.ts' --forceExit",
+    "test:integration": "jest --testMatch='**/__tests__/integration/**/*.test.ts' --forceExit --runInBand",
+    "test:coverage": "jest --coverage --forceExit --detectOpenHandles"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.10.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.2",
+    "multer": "^2.2.0",
+    "nodemailer": "^9.0.1",
+    "redis": "^6.0.0",
+    "socket.io": "^4.8.3",
+    "uuid": "^14.0.1",
+    "zod": "^4.4.3"
+  }
+}
